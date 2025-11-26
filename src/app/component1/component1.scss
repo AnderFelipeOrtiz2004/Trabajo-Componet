@@ -1,0 +1,51 @@
+.navBar {
+    background: linear-gradient(180deg, #1e1e2f, #2c2c54);
+    width: 180px;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    padding: 20px 10px;
+    align-items: center;
+    margin: 0;
+    border-right: 2px solid #444;
+    box-shadow: 2px 0 8px rgba(0,0,0,0.3);
+}
+
+.navBar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+}
+
+.navBar ul li {
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.navBar ul li button {
+    cursor: pointer;
+    background-color: #3a3a6a;
+    color: #f1f1f1;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 90%;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.navBar ul li button span {
+    font-size: 14px;
+    font-weight: 500;
+    color: #f1f1f1;
+}
+
+.navBar ul li button:hover {
+    background-color: #ff4b5c;
+    transform: scale(1.05);
+}
